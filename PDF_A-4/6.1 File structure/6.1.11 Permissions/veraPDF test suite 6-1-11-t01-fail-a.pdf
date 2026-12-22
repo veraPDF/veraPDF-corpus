@@ -33,12 +33,12 @@ endobj
 endobj
 5 0 obj
 <<
-/Length 882
+/Length 873
 /Type /Metadata
 /Subtype /XML
 >>
 stream
-<?xpacket begin='ï»¿' id='W5M0MpCehiHzreSzNTczkc9d'?>
+<?xpacket begin='' id='W5M0MpCehiHzreSzNTczkc9d'?>
 <x:xmpmeta xmlns:x="adobe:ns:meta/">
   <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
     <rdf:Description xmlns:dc="http://purl.org/dc/elements/1.1/" rdf:about="">
@@ -48,12 +48,13 @@ stream
         </rdf:Seq>
       </dc:creator>
     </rdf:Description>
-    <rdf:Description xmlns:xmp="http://ns.adobe.com/xap/1.0/" rdf:about="" xmp:CreatorTool="veraPDF Test Builder" xmp:CreateDate="2020-12-20T18:07:32+03:00" xmp:ModifyDate="2020-12-20T18:07:32+03:00"/>
+    <rdf:Description xmlns:xmp="http://ns.adobe.com/xap/1.0/" rdf:about="" xmp:CreatorTool="veraPDF Test Builder" xmp:CreateDate="2020-12-20T18:07:32+03:00" xmp:ModifyDate="2026-12-22T10:34:20Z"/>
     <rdf:Description xmlns:pdf="http://ns.adobe.com/pdf/1.3/" rdf:about="" pdf:Producer="veraPDF Test Builder 1.0"/>
     <rdf:Description xmlns:pdfaid="http://www.aiim.org/pdfa/ns/id/" rdf:about="" pdfaid:part="4" pdfaid:rev="2020"/>
   </rdf:RDF>
 </x:xmpmeta>
 <?xpacket end='w'?>
+
 endstream
 endobj
 6 0 obj
@@ -87,7 +88,7 @@ endobj
 <<
 /Parent 6 0 R
 /Prev 11 0 R
-/Title (expected message: The permissions dictionary contains keys other than UR3 and DocMDP)
+/Title (expected message: The document permissions dictionary contains key\(s\) XX other than DocMDP)
 >>
 endobj
 10 0 obj
@@ -122,19 +123,19 @@ xref
 0000000221 00000 n
 0000000278 00000 n
 0000000311 00000 n
-0000001276 00000 n
-0000001392 00000 n
-0000001525 00000 n
-0000001596 00000 n
-0000001738 00000 n
-0000001817 00000 n
-0000001909 00000 n
+0000001267 00000 n
+0000001383 00000 n
+0000001516 00000 n
+0000001587 00000 n
+0000001737 00000 n
+0000001816 00000 n
+0000001908 00000 n
 trailer
 <<
 /Size 13
 /Root 1 0 R
-/ID [<D6CF927DCF82444068EB69AF5914F807> <CACB92F60DAD294CA1FF34F2F66A7025>]
+/ID [<D6CF927DCF82444068EB69AF5914F807> <CCC698070E58D784D87A9671098218FC>]
 >>
 startxref
-1991
+1990
 %%EOF
