@@ -1,0 +1,92 @@
+%PDF-2.0
+%µ¶
+% Written by MuPDF 1.28.2
+
+1 0 obj
+<</Type/Catalog/Outlines 2 0 R/OutputIntents[]/PageMode/UseOutlines/Pages 3 0 R/Perms 4 0 R/Metadata 5 0 R>>
+endobj
+
+2 0 obj
+<</Type/Outlines/Count 6/First 6 0 R/Last 6 0 R>>
+endobj
+
+3 0 obj
+<</Type/Pages/Count 1/Kids[7 0 R]>>
+endobj
+
+4 0 obj
+<<>>
+endobj
+
+5 0 obj
+<</Type/Metadata/Subtype/XML/Length 868>>
+stream
+<?xpacket begin='' id='W5M0MpCehiHzreSzNTczkc9d'?>
+<x:xmpmeta xmlns:x="adobe:ns:meta/">
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+    <rdf:Description xmlns:dc="http://purl.org/dc/elements/1.1/" rdf:about="">
+      <dc:creator>
+        <rdf:Seq>
+          <rdf:li>veraPDF Consortium</rdf:li>
+        </rdf:Seq>
+      </dc:creator>
+    </rdf:Description>
+    <rdf:Description xmlns:xmp="http://ns.adobe.com/xap/1.0/" rdf:about="" xmp:CreatorTool="veraPDF Test Builder" xmp:CreateDate="2026-12-22T10:34:21Z" xmp:ModifyDate="2026-12-22T10:34:21Z"/>
+    <rdf:Description xmlns:pdf="http://ns.adobe.com/pdf/1.3/" rdf:about="" pdf:Producer="veraPDF Test Builder 1.0"/>
+    <rdf:Description xmlns:pdfaid="http://www.aiim.org/pdfa/ns/id/" rdf:about="" pdfaid:part="4" pdfaid:rev="2020"/>
+  </rdf:RDF>
+</x:xmpmeta>
+<?xpacket end='w'?>
+
+endstream
+endobj
+
+6 0 obj
+<</Count 5/First 8 0 R/Last 9 0 R/Parent 2 0 R/Title(veraPDF test suite: 6-1-11-t01-pass-b)>>
+endobj
+
+7 0 obj
+<</Type/Page/CropBox[0 0 500 500]/MediaBox[0 0 500 500]/Parent 3 0 R/Resources<<>>>>
+endobj
+
+8 0 obj
+<</Next 10 0 R/Parent 6 0 R/Title(clause 6-1-11)>>
+endobj
+
+9 0 obj
+<</Parent 6 0 R/Prev 11 0 R/Title(expected message: The permissions dictionary is empty)>>
+endobj
+
+10 0 obj
+<</Next 12 0 R/Parent 6 0 R/Prev 8 0 R/Title(topic 01)>>
+endobj
+
+11 0 obj
+<</Next 9 0 R/Parent 6 0 R/Prev 12 0 R/Title(expected result: pass)>>
+endobj
+
+12 0 obj
+<</Next 11 0 R/Parent 6 0 R/Prev 10 0 R/Title(instance b)>>
+endobj
+
+xref
+0 13
+0000000000 65535 f 
+0000000042 00000 n 
+0000000167 00000 n 
+0000000233 00000 n 
+0000000285 00000 n 
+0000000306 00000 n 
+0000001250 00000 n 
+0000001360 00000 n 
+0000001461 00000 n 
+0000001528 00000 n 
+0000001635 00000 n 
+0000001709 00000 n 
+0000001796 00000 n 
+
+trailer
+<</Size 13/Root 1 0 R/ID[<D6CF927DCF82444068EB69AF5914F807><6107D60B109F17D3D8C3288AE1CF3934>]>>
+startxref
+1873
+%%EOF

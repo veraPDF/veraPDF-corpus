@@ -1,0 +1,124 @@
+%PDF-2.0
+%µ¶
+% Written by MuPDF 1.28.2
+
+1 0 obj
+<</Type/Catalog/Outlines 2 0 R/OutputIntents[]/PageMode/UseOutlines/Pages 3 0 R/Perms 4 0 R/Metadata 5 0 R/AcroForm<</SigFlags 3/Fields[14 0 R]>>>>
+endobj
+
+2 0 obj
+<</Type/Outlines/Count 6/First 6 0 R/Last 6 0 R>>
+endobj
+
+3 0 obj
+<</Type/Pages/Count 1/Kids[7 0 R]>>
+endobj
+
+4 0 obj
+<</DocMDP 13 0 R>>
+endobj
+
+5 0 obj
+<</Type/Metadata/Subtype/XML/Length 868>>
+stream
+<?xpacket begin='' id='W5M0MpCehiHzreSzNTczkc9d'?>
+<x:xmpmeta xmlns:x="adobe:ns:meta/">
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+    <rdf:Description xmlns:dc="http://purl.org/dc/elements/1.1/" rdf:about="">
+      <dc:creator>
+        <rdf:Seq>
+          <rdf:li>veraPDF Consortium</rdf:li>
+        </rdf:Seq>
+      </dc:creator>
+    </rdf:Description>
+    <rdf:Description xmlns:xmp="http://ns.adobe.com/xap/1.0/" rdf:about="" xmp:CreatorTool="veraPDF Test Builder" xmp:CreateDate="2026-12-22T10:34:21Z" xmp:ModifyDate="2026-12-22T10:34:21Z"/>
+    <rdf:Description xmlns:pdf="http://ns.adobe.com/pdf/1.3/" rdf:about="" pdf:Producer="veraPDF Test Builder 1.0"/>
+    <rdf:Description xmlns:pdfaid="http://www.aiim.org/pdfa/ns/id/" rdf:about="" pdfaid:part="4" pdfaid:rev="2020"/>
+  </rdf:RDF>
+</x:xmpmeta>
+<?xpacket end='w'?>
+
+endstream
+endobj
+
+6 0 obj
+<</Count 5/First 8 0 R/Last 9 0 R/Parent 2 0 R/Title(veraPDF test suite: 6-1-11-t01-fail-c)>>
+endobj
+
+7 0 obj
+<</Type/Page/CropBox[0 0 500 500]/MediaBox[0 0 500 500]/Parent 3 0 R/Resources<<>>/Annots[14 0 R]>>
+endobj
+
+8 0 obj
+<</Next 10 0 R/Parent 6 0 R/Title(clause 6-1-11)>>
+endobj
+
+9 0 obj
+<</Parent 6 0 R/Prev 11 0 R/Title(expected message: The document permissions dictionary contains key\(s\) UR3 other than DocMDP)>>
+endobj
+
+10 0 obj
+<</Next 12 0 R/Parent 6 0 R/Prev 8 0 R/Title(topic 01)>>
+endobj
+
+11 0 obj
+<</Next 9 0 R/Parent 6 0 R/Prev 12 0 R/Title(expected result: fail)>>
+endobj
+
+12 0 obj
+<</Next 11 0 R/Parent 6 0 R/Prev 10 0 R/Title(instance c)>>
+endobj
+
+13 0 obj
+<</Type/Sig/Filter/Adobe.PPKLite/SubFilter/adbe.pkcs7.detached/ByteRange[0      2104      3448       690]/Contents<3082029b06092a864886f70d010702a082028c30820288020101310d300b0609608648016503040201300b06092a864886f70d010701a0820159308201553081fda00302010202143dbec2a278e77b08dbc4eaf0b00a537a83c7bd73300a06082a8648ce3d040302301a3118301606035504030c0f50444620436f727075732054657374301e170d3236313232323130343335335a170d3336313231393130343335335a301a3118301606035504030c0f50444620436f7270757320546573743059301306072a8648ce3d020106082a8648ce3d03010703420004896889c3fd5df133f1035bc1c8482ff7199ad9876ac0c8e0761c304c86fb6340415e96c8f9498c752f8e41c9ea02756d18267bd58c574f705b84e98d8664b6c7a321301f301d0603551d0e04160414ce7afdd923c8a2814903f1bc1033996e8ef7e3b8300a06082a8648ce3d040302034700304402206e20c030faa015b8342918cdf3e2e7ac0b7d63d87da08dcb1665071764f7e3f2022050a10166cd040c4a5f3a100bbea5f93d80c28e272471cf28fd9d012aa156ee1031820108308201040201013032301a3118301606035504030c0f50444620436f72707573205465737402143dbec2a278e77b08dbc4eaf0b00a537a83c7bd73300b0609608648016503040201a069301806092a864886f70d010903310b06092a864886f70d010701301c06092a864886f70d010905310f170d3236313232323130343335345a302f06092a864886f70d0109043122042048d5dad4d67e3eba55d43712d64a57db267e6c5bef8ae1731b6e9de0f92e49b0300a06082a8648ce3d04030204473045022100c9b51cf854767e50b21fb0b43b816170a7ed0dbd1beaa372d11511a873c20de00220348fa4b3a357ebd68e0d5e8ad68d0360a40abbae6c379ed6143ea37c86ff131d>/Reference[<</Type/SigRef/TransformMethod/DocMDP/Data 1 0 R/DigestMethod/SHA256/TransformParams<</Type/TransformParams/P 2/V/1.2>>>>]>>
+endobj
+
+14 0 obj
+<</Type/Annot/Subtype/Widget/FT/Sig/T(Certification)/V 13 0 R/F 132/Rect[0 0 0 0]/P 7 0 R>>
+endobj
+
+xref
+0 15
+0000000000 65535 f 
+0000000042 00000 n 
+0000000206 00000 n 
+0000000272 00000 n 
+0000000324 00000 n 
+0000000359 00000 n 
+0000001303 00000 n 
+0000001413 00000 n 
+0000001529 00000 n 
+0000001596 00000 n 
+0000001743 00000 n 
+0000001817 00000 n 
+0000001904 00000 n 
+0000001981 00000 n 
+0000003592 00000 n 
+
+trailer
+<</Size 15/Root 1 0 R/ID[<D6CF927DCF82444068EB69AF5914F807><1E9EBA45E3705671AE4C2E234055D19E>]>>
+startxref
+3701
+%%EOF
+
+% Written by MuPDF 1.28.2
+
+4 0 obj
+<</DocMDP 13 0 R/UR3 15 0 R>>
+endobj
+
+15 0 obj
+<</Type/Sig/Filter/Adobe.PPKLite/SubFilter/adbe.pkcs7.detached/ByteRange[0      4335      5679       347]/Contents<3082029b06092a864886f70d010702a082028c30820288020101310d300b0609608648016503040201300b06092a864886f70d010701a0820159308201553081fda00302010202143dbec2a278e77b08dbc4eaf0b00a537a83c7bd73300a06082a8648ce3d040302301a3118301606035504030c0f50444620436f727075732054657374301e170d3236313232323130343335335a170d3336313231393130343335335a301a3118301606035504030c0f50444620436f7270757320546573743059301306072a8648ce3d020106082a8648ce3d03010703420004896889c3fd5df133f1035bc1c8482ff7199ad9876ac0c8e0761c304c86fb6340415e96c8f9498c752f8e41c9ea02756d18267bd58c574f705b84e98d8664b6c7a321301f301d0603551d0e04160414ce7afdd923c8a2814903f1bc1033996e8ef7e3b8300a06082a8648ce3d040302034700304402206e20c030faa015b8342918cdf3e2e7ac0b7d63d87da08dcb1665071764f7e3f2022050a10166cd040c4a5f3a100bbea5f93d80c28e272471cf28fd9d012aa156ee1031820108308201040201013032301a3118301606035504030c0f50444620436f72707573205465737402143dbec2a278e77b08dbc4eaf0b00a537a83c7bd73300b0609608648016503040201a069301806092a864886f70d010903310b06092a864886f70d010701301c06092a864886f70d010905310f170d3236313232323130343335345a302f06092a864886f70d01090431220420862959ffdd23846c67c616433c3406a515d1f1e92000a924c0418621632f7f28300a06082a8648ce3d0403020447304502201e308bff927c8a59e94541c30cec030a485bb0d9b772237dac5b6878f1a2c731022100f30f040bcbe3ac56640a7847c46345515f731103b26e06ad39642b8af8ebb348>/Reference[<</Type/SigRef/TransformMethod/UR/Data 1 0 R/DigestMethod/SHA256/TransformParams<</Type/TransformParams/Document[/FullSave]/V/2.2>>>>]>>
+endobj
+
+xref
+4 1
+0000004166 00000 n 
+15 1
+0000004212 00000 n 
+
+trailer
+<</Size 16/Root 1 0 R/ID[<D6CF927DCF82444068EB69AF5914F807><9A5C8E2E863137E890DE0E5C525909EE>]/Prev 3701>>
+startxref
+5835
+%%EOF
